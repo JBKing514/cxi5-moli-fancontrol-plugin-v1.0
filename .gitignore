@@ -1,0 +1,12 @@
+# Build artifacts & local logs
+bin/
+obj/
+*.pdb
+*.log
+*.bak
+*.user
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
